@@ -1,5 +1,5 @@
 import os
-from scrapling import Fetcher
+from scrapling.fetchers import Fetcher
 from dotenv import load_dotenv
 
 load_dotenv()
