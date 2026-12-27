@@ -14,7 +14,7 @@ Uygulamayı çalıştırmak için bilgisayarınızda Python yüklü olmalıdır.
 
 1.  **Gerekli kütüphaneleri kurun:**
     ```bash
-    pip install scrapling fastapi uvicorn curl_cffi python-dotenv
+    pip install -r requirements.txt
     ```
 
 2.  **Ortam Değişkenlerini Ayarlayın:**
